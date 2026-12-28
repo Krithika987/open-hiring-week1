@@ -4,9 +4,9 @@
 
 | Skill | Current Level (0–5) |
 |---|---|
-| Python Programming | _3__ |
-| Logical Thinking | __4_ |
-| Data Literacy | __3_ |
+| Python Programming | _3_ |
+| Logical Thinking | __4 |
+| Data Literacy | __2 |
 
 ## Week 1 Learning Goals
 - Understand Python basics.
